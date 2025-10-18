@@ -1,0 +1,1367 @@
+{
+  "version": "2.0.0",
+  "total_voices": 107,
+  "languages": [
+    "vi", "en", "ja", "zh", "ko", "fr", "es", "de", "ru", "it", "special"
+  ],
+  "voices": {
+    "vi": {
+      "language": "Vietnamese",
+      "voices": [
+        {
+          "id": "vi_linh_female_1",
+          "name": "Linh",
+          "gender": "female",
+          "accent": "Northern",
+          "style": "gentle, emotional",
+          "description": "Bắc – nhẹ nhàng, truyền cảm",
+          "sample_text": "Xin chào! Tôi là giọng nói Linh, giọng Bắc nhẹ nhàng và truyền cảm.",
+          "tags": ["gentle", "emotional", "northern", "female"],
+          "recommended_for": ["storytelling", "audiobook", "presentation"]
+        },
+        {
+          "id": "vi_mai_female_2",
+          "name": "Mai",
+          "gender": "female",
+          "accent": "Southern",
+          "style": "warm, friendly",
+          "description": "Nam Bộ – gần gũi, ấm áp",
+          "sample_text": "Chào bạn! Giọng Mai đây, giọng Nam Bộ gần gũi và ấm áp.",
+          "tags": ["warm", "friendly", "southern", "female"],
+          "recommended_for": ["casual", "friendly", "warm"]
+        },
+        {
+          "id": "vi_nam_male_1",
+          "name": "Nam",
+          "gender": "male",
+          "accent": "Central",
+          "style": "clear, strong",
+          "description": "Trung Bộ – rõ ràng, mạnh mẽ",
+          "sample_text": "Chào mừng! Tôi là Nam, giọng Trung Bộ rõ ràng và mạnh mẽ.",
+          "tags": ["clear", "strong", "central", "male"],
+          "recommended_for": ["announcement", "presentation", "professional"]
+        },
+        {
+          "id": "vi_huong_female_3",
+          "name": "Hương",
+          "gender": "female",
+          "age_group": "child",
+          "style": "innocent, cute",
+          "description": "Trẻ em – trong sáng, dễ thương",
+          "sample_text": "Xin chào các bạn! Tôi là Hương, giọng trẻ em trong sáng và dễ thương.",
+          "tags": ["innocent", "cute", "child", "female"],
+          "recommended_for": ["children_content", "cartoon", "educational"]
+        },
+        {
+          "id": "vi_huy_male_2",
+          "name": "Huy",
+          "gender": "male",
+          "age_group": "child",
+          "style": "energetic, lively",
+          "description": "Trẻ em – nhanh, hoạt bát",
+          "sample_text": "Chào! Tôi là Huy, giọng trẻ em nhanh nhẹn và hoạt bát.",
+          "tags": ["energetic", "lively", "child", "male"],
+          "recommended_for": ["children_content", "games", "animation"]
+        },
+        {
+          "id": "vi_trang_female_4",
+          "name": "Trang",
+          "gender": "female",
+          "style": "advertisement, strong",
+          "description": "Giọng quảng cáo – mạnh, rõ",
+          "sample_text": "Đây là giọng Trang, chuyên nghiệp cho quảng cáo và thuyết minh.",
+          "tags": ["advertisement", "strong", "clear", "female"],
+          "recommended_for": ["advertisement", "commercial", "promotion"]
+        },
+        {
+          "id": "vi_quang_male_3",
+          "name": "Quang",
+          "gender": "male",
+          "style": "emotional, warm",
+          "description": "Giọng truyền cảm – trầm ấm",
+          "sample_text": "Chào bạn! Tôi là Quang, giọng nam truyền cảm và trầm ấm.",
+          "tags": ["emotional", "warm", "male", "deep"],
+          "recommended_for": ["storytelling", "audiobook", "emotional_content"]
+        },
+        {
+          "id": "vi_linh_hoa_female_5",
+          "name": "Linh Hoa",
+          "gender": "female",
+          "style": "mysterious, ethereal",
+          "description": "Bí ẩn, âm vang nhẹ",
+          "sample_text": "Tôi là Linh Hoa, giọng nữ bí ẩn với âm vang nhẹ nhàng.",
+          "tags": ["mysterious", "ethereal", "female", "unique"],
+          "recommended_for": ["fantasy", "mystery", "dramatic"]
+        },
+        {
+          "id": "vi_duong_male_4",
+          "name": "Dương",
+          "gender": "male",
+          "style": "robotic, metallic",
+          "description": "Giọng robot nhẹ, âm kim loại",
+          "sample_text": "Xin chào! Tôi là Dương, giọng robot với âm kim loại nhẹ.",
+          "tags": ["robotic", "metallic", "male", "tech"],
+          "recommended_for": ["technology", "futuristic", "AI_content"]
+        },
+        {
+          "id": "vi_thanh_female_6",
+          "name": "Thanh",
+          "gender": "female",
+          "style": "audiobook, slow, smooth",
+          "description": "Giọng đọc sách nói – chậm, êm",
+          "sample_text": "Chào mừng! Tôi là Thanh, giọng chuyên nghiệp cho sách nói.",
+          "tags": ["audiobook", "slow", "smooth", "female"],
+          "recommended_for": ["audiobook", "reading", "education"]
+        }
+      ]
+    },
+    "en": {
+      "language": "English",
+      "voices": [
+        {
+          "id": "en_john_us_male_1",
+          "name": "John US",
+          "gender": "male",
+          "accent": "American",
+          "style": "neutral, clear",
+          "description": "US – trung tính, rõ ràng",
+          "sample_text": "Hello! I'm John, American accent - neutral and clear.",
+          "tags": ["neutral", "clear", "american", "male"],
+          "recommended_for": ["business", "presentation", "general"]
+        },
+        {
+          "id": "en_emma_uk_female_1",
+          "name": "Emma UK",
+          "gender": "female",
+          "accent": "British",
+          "style": "elegant, classic",
+          "description": "UK – sang trọng, cổ điển",
+          "sample_text": "Good day! I'm Emma with a British accent - elegant and classic.",
+          "tags": ["elegant", "classic", "british", "female"],
+          "recommended_for": ["formal", "elegant", "classic"]
+        },
+        {
+          "id": "en_mike_au_male_2",
+          "name": "Mike AU",
+          "gender": "male",
+          "accent": "Australian",
+          "style": "friendly, casual",
+          "description": "Australia – thân thiện, hơi slang",
+          "sample_text": "G'day mate! I'm Mike with an Aussie accent - friendly and casual.",
+          "tags": ["friendly", "casual", "australian", "male"],
+          "recommended_for": ["casual", "friendly", "relaxed"]
+        },
+        {
+          "id": "en_alice_uk_female_2",
+          "name": "Alice UK",
+          "gender": "female",
+          "accent": "British",
+          "style": "warm, narration",
+          "description": "Anh – ấm áp, thuyết minh",
+          "sample_text": "Hello there! I'm Alice, warm British voice perfect for narration.",
+          "tags": ["warm", "narration", "british", "female"],
+          "recommended_for": ["narration", "storytelling", "documentary"]
+        },
+        {
+          "id": "en_sophia_us_female_3",
+          "name": "Sophia US",
+          "gender": "female",
+          "accent": "American",
+          "style": "bright, youthful",
+          "description": "US – sáng, trẻ trung",
+          "sample_text": "Hi! I'm Sophia, bright and youthful American voice.",
+          "tags": ["bright", "youthful", "american", "female"],
+          "recommended_for": ["youth", "energetic", "modern"]
+        },
+        {
+          "id": "en_william_us_male_3",
+          "name": "William US",
+          "gender": "male",
+          "accent": "American",
+          "style": "deep, masculine",
+          "description": "US – giọng nam trầm",
+          "sample_text": "Greetings! I'm William, deep and masculine American voice.",
+          "tags": ["deep", "masculine", "american", "male"],
+          "recommended_for": ["authority", "serious", "professional"]
+        },
+        {
+          "id": "en_chloe_uk_female_4",
+          "name": "Chloe UK",
+          "gender": "female",
+          "accent": "British",
+          "style": "graceful, gentle",
+          "description": "UK – thanh lịch, nhẹ nhàng",
+          "sample_text": "Hello! I'm Chloe, graceful and gentle British accent.",
+          "tags": ["graceful", "gentle", "british", "female"],
+          "recommended_for": ["elegant", "gentle", "refined"]
+        },
+        {
+          "id": "en_henry_us_male_4",
+          "name": "Henry US",
+          "gender": "male",
+          "accent": "American",
+          "style": "strong, professional",
+          "description": "US – mạnh, chuyên nghiệp",
+          "sample_text": "Good day! I'm Henry, strong and professional American voice.",
+          "tags": ["strong", "professional", "american", "male"],
+          "recommended_for": ["business", "professional", "corporate"]
+        },
+        {
+          "id": "en_olivia_uk_female_5",
+          "name": "Olivia UK",
+          "gender": "female",
+          "accent": "British",
+          "style": "sweet, emotional",
+          "description": "UK – ngọt ngào, truyền cảm",
+          "sample_text": "Hello! I'm Olivia, sweet and emotional British voice.",
+          "tags": ["sweet", "emotional", "british", "female"],
+          "recommended_for": ["emotional", "romantic", "tender"]
+        },
+        {
+          "id": "en_ethan_us_male_5",
+          "name": "Ethan US",
+          "gender": "male",
+          "accent": "American",
+          "style": "clear, articulate",
+          "description": "US – dõng dạc, rõ lời",
+          "sample_text": "Hi there! I'm Ethan, clear and articulate American voice.",
+          "tags": ["clear", "articulate", "american", "male"],
+          "recommended_for": ["education", "instruction", "clear_communication"]
+        }
+      ]
+    },
+    "ja": {
+      "language": "Japanese",
+      "voices": [
+        {
+          "id": "ja_hana_female_1",
+          "name": "Hana",
+          "gender": "female",
+          "accent": "Tokyo",
+          "style": "gentle, graceful",
+          "description": "Tokyo – dịu dàng, thanh thoát",
+          "sample_text": "こんにちは！私は花です。東京の優しくて上品な声です。",
+          "tags": ["gentle", "graceful", "tokyo", "female"],
+          "recommended_for": ["elegant", "formal", "graceful"]
+        },
+        {
+          "id": "ja_yuki_female_2",
+          "name": "Yuki",
+          "gender": "female",
+          "style": "anime, bright",
+          "description": "Anime – trong sáng, vui vẻ",
+          "sample_text": "やっほー！雪だよ！アニメみたいに明るくて楽しい声でしょ？",
+          "tags": ["anime", "bright", "cheerful", "female"],
+          "recommended_for": ["anime", "cartoon", "cheerful"]
+        },
+        {
+          "id": "ja_haru_male_1",
+          "name": "Haru",
+          "gender": "male",
+          "style": "anime, energetic",
+          "description": "Anime – nhanh, năng động",
+          "sample_text": "よお！春だ！アニメみたいに早くてエネルギッシュな声だぜ！",
+          "tags": ["anime", "energetic", "fast", "male"],
+          "recommended_for": ["anime", "energetic", "dynamic"]
+        },
+        {
+          "id": "ja_akira_male_2",
+          "name": "Akira",
+          "gender": "male",
+          "style": "deep, emotional",
+          "description": "Trầm ấm, truyền cảm",
+          "sample_text": "こんにちは。明です。深くて感情豊かな声をしています。",
+          "tags": ["deep", "emotional", "male", "warm"],
+          "recommended_for": ["dramatic", "emotional", "serious"]
+        },
+        {
+          "id": "ja_sakura_female_3",
+          "name": "Sakura",
+          "gender": "female",
+          "style": "gentle, kind",
+          "description": "Hiền, dịu dàng",
+          "sample_text": "こんにちは。桜です。優しくて穏やかな声でお話しします。",
+          "tags": ["gentle", "kind", "female", "soft"],
+          "recommended_for": ["gentle", "kind", "soft"]
+        },
+        {
+          "id": "ja_riko_female_4",
+          "name": "Riko",
+          "gender": "female",
+          "age_group": "child",
+          "style": "cute, childlike",
+          "description": "Dễ thương, giọng trẻ em",
+          "sample_text": "こんにちは！りこだよ！子供みたいにかわいい声でしょ？",
+          "tags": ["cute", "childlike", "child", "female"],
+          "recommended_for": ["children", "cute", "innocent"]
+        },
+        {
+          "id": "ja_ken_male_3",
+          "name": "Ken",
+          "gender": "male",
+          "style": "strong, powerful",
+          "description": "Giọng lớn, mạnh mẽ",
+          "sample_text": "よお！健だ！大きくて力強い声で話すぜ！",
+          "tags": ["strong", "powerful", "male", "loud"],
+          "recommended_for": ["strong", "powerful", "authoritative"]
+        },
+        {
+          "id": "ja_natsuki_female_5",
+          "name": "Natsuki",
+          "gender": "female",
+          "style": "elegant, refined",
+          "description": "Thanh lịch, nhẹ nhàng",
+          "sample_text": "こんにちは。夏希です。上品で洗練された声でお話しします。",
+          "tags": ["elegant", "refined", "female", "sophisticated"],
+          "recommended_for": ["elegant", "refined", "sophisticated"]
+        },
+        {
+          "id": "ja_takumi_male_4",
+          "name": "Takumi",
+          "gender": "male",
+          "style": "deep, warm",
+          "description": "Trầm, ấm áp",
+          "sample_text": "こんにちは。匠です。深くて温かい声をしています。",
+          "tags": ["deep", "warm", "male", "mature"],
+          "recommended_for": ["mature", "warm", "deep"]
+        },
+        {
+          "id": "ja_mei_female_6",
+          "name": "Mei",
+          "gender": "female",
+          "style": "bright, soft",
+          "description": "Trong sáng, hơi nhỏ nhẹ",
+          "sample_text": "こんにちは。芽衣です。明るくて少し小さな声でお話しします。",
+          "tags": ["bright", "soft", "female", "delicate"],
+          "recommended_for": ["delicate", "soft", "bright"]
+        }
+      ]
+    },
+    "zh": {
+      "language": "Chinese",
+      "voices": [
+        {
+          "id": "zh_li_wei_male_1",
+          "name": "Li Wei",
+          "gender": "male",
+          "accent": "Mandarin",
+          "style": "standard, clear",
+          "description": "Trung Quốc (Mandarin) – chuẩn Bắc Kinh",
+          "sample_text": "你好！我是李伟，标准的北京普通话。",
+          "tags": ["standard", "clear", "mandarin", "male"],
+          "recommended_for": ["formal", "business", "education"]
+        },
+        {
+          "id": "zh_mei_li_female_1",
+          "name": "Mei Li",
+          "gender": "female",
+          "accent": "Mandarin",
+          "style": "sweet, gentle",
+          "description": "Mandarin – ngọt ngào",
+          "sample_text": "你好！我是美莉，甜美温柔的普通话。",
+          "tags": ["sweet", "gentle", "mandarin", "female"],
+          "recommended_for": ["sweet", "gentle", "romantic"]
+        },
+        {
+          "id": "zh_xiao_yun_female_2",
+          "name": "Xiao Yun",
+          "gender": "female",
+          "accent": "Mandarin",
+          "style": "youthful, soft",
+          "description": "nhẹ nhàng, trẻ trung",
+          "sample_text": "你好！我是小云，年轻轻柔的声音。",
+          "tags": ["youthful", "soft", "mandarin", "female"],
+          "recommended_for": ["youthful", "soft", "modern"]
+        },
+        {
+          "id": "zh_jun_male_2",
+          "name": "Jun",
+          "gender": "male",
+          "accent": "Mandarin",
+          "style": "deep, professional",
+          "description": "trầm, chuyên nghiệp",
+          "sample_text": "你好！我是军，深沉专业的普通话。",
+          "tags": ["deep", "professional", "mandarin", "male"],
+          "recommended_for": ["professional", "serious", "business"]
+        },
+        {
+          "id": "zh_xiao_hei_male_3",
+          "name": "Xiao Hei",
+          "gender": "male",
+          "style": "robotic, bass",
+          "description": "robot, âm bass",
+          "sample_text": "你好！我是小黑，机器人般的声音。",
+          "tags": ["robotic", "bass", "male", "tech"],
+          "recommended_for": ["technology", "robotic", "futuristic"]
+        },
+        {
+          "id": "zh_ling_female_3",
+          "name": "Ling",
+          "gender": "female",
+          "accent": "Mandarin",
+          "style": "bright, soft",
+          "description": "trong sáng, mềm mại",
+          "sample_text": "你好！我是玲，明亮柔和的声音。",
+          "tags": ["bright", "soft", "mandarin", "female"],
+          "recommended_for": ["bright", "soft", "cheerful"]
+        },
+        {
+          "id": "zh_fang_female_4",
+          "name": "Fang",
+          "gender": "female",
+          "accent": "Mandarin",
+          "style": "emotional, romantic",
+          "description": "truyền cảm, hơi lãng mạn",
+          "sample_text": "你好！我是芳，富有感情和浪漫色彩的声音。",
+          "tags": ["emotional", "romantic", "mandarin", "female"],
+          "recommended_for": ["emotional", "romantic", "dramatic"]
+        },
+        {
+          "id": "zh_chen_male_4",
+          "name": "Chen",
+          "gender": "male",
+          "accent": "Mandarin",
+          "style": "neutral, balanced",
+          "description": "nam trung tính",
+          "sample_text": "你好！我是陈，中性平衡的男声。",
+          "tags": ["neutral", "balanced", "mandarin", "male"],
+          "recommended_for": ["neutral", "balanced", "general"]
+        },
+        {
+          "id": "zh_yue_female_5",
+          "name": "Yue",
+          "gender": "female",
+          "accent": "Mandarin",
+          "style": "feminine, gentle",
+          "description": "nữ tính, dịu dàng",
+          "sample_text": "你好！我是月，女性化温柔的声音。",
+          "tags": ["feminine", "gentle", "mandarin", "female"],
+          "recommended_for": ["feminine", "gentle", "soft"]
+        },
+        {
+          "id": "zh_bo_male_5",
+          "name": "Bo",
+          "gender": "male",
+          "accent": "Mandarin",
+          "style": "strong, clear",
+          "description": "mạnh mẽ, rõ consonant",
+          "sample_text": "你好！我是波，强壮清晰的男声。",
+          "tags": ["strong", "clear", "mandarin", "male"],
+          "recommended_for": ["strong", "clear", "authoritative"]
+        }
+      ]
+    },
+    "ko": {
+      "language": "Korean",
+      "voices": [
+        {
+          "id": "ko_jisoo_female_1",
+          "name": "Jisoo",
+          "gender": "female",
+          "accent": "Seoul",
+          "style": "soft, gentle",
+          "description": "Seoul – mềm mại, nhẹ nhàng",
+          "sample_text": "안녕하세요! 지수예요. 서울의 부드럽고 온화한 목소리입니다.",
+          "tags": ["soft", "gentle", "seoul", "female"],
+          "recommended_for": ["gentle", "soft", "warm"]
+        },
+        {
+          "id": "ko_minho_male_1",
+          "name": "Minho",
+          "gender": "male",
+          "accent": "Korean",
+          "style": "deep, strong",
+          "description": "trầm, mạnh mẽ",
+          "sample_text": "안녕하세요! 민호입니다. 깊고 강한 남성 목소리예요.",
+          "tags": ["deep", "strong", "korean", "male"],
+          "recommended_for": ["strong", "authoritative", "deep"]
+        },
+        {
+          "id": "ko_haneul_female_2",
+          "name": "HaNeul",
+          "gender": "female",
+          "accent": "Korean",
+          "style": "feminine, bright",
+          "description": "nữ tính, trong sáng",
+          "sample_text": "안녕하세요! 하늘입니다. 여성스럽고 밝은 목소리예요.",
+          "tags": ["feminine", "bright", "korean", "female"],
+          "recommended_for": ["feminine", "bright", "cheerful"]
+        },
+        {
+          "id": "ko_jiho_male_2",
+          "name": "Jiho",
+          "gender": "male",
+          "accent": "Korean",
+          "style": "neutral, clear",
+          "description": "trung tính, rõ chữ",
+          "sample_text": "안녕하세요! 지호입니다. 중성적이고 명확한 목소리예요.",
+          "tags": ["neutral", "clear", "korean", "male"],
+          "recommended_for": ["neutral", "clear", "professional"]
+        },
+        {
+          "id": "ko_sujin_female_3",
+          "name": "Sujin",
+          "gender": "female",
+          "accent": "Korean",
+          "style": "gentle, melancholic",
+          "description": "dịu dàng, hơi buồn",
+          "sample_text": "안녕하세요! 수진입니다. 부드럽고 약간 슬픈 목소리예요.",
+          "tags": ["gentle", "melancholic", "korean", "female"],
+          "recommended_for": ["gentle", "melancholic", "emotional"]
+        },
+        {
+          "id": "ko_taeyang_male_3",
+          "name": "Taeyang",
+          "gender": "male",
+          "accent": "Korean",
+          "style": "resonant, emotional",
+          "description": "vang, truyền cảm",
+          "sample_text": "안녕하세요! 태양입니다. 울림이 있고 감정적인 목소리예요.",
+          "tags": ["resonant", "emotional", "korean", "male"],
+          "recommended_for": ["emotional", "resonant", "dramatic"]
+        },
+        {
+          "id": "ko_yuna_female_4",
+          "name": "Yuna",
+          "gender": "female",
+          "age_group": "child",
+          "style": "childlike, cute",
+          "description": "trẻ em, dễ thương",
+          "sample_text": "안녕! 유나야! 어린이처럼 귀여운 목소리지?",
+          "tags": ["childlike", "cute", "child", "female"],
+          "recommended_for": ["children", "cute", "innocent"]
+        },
+        {
+          "id": "ko_seojun_male_4",
+          "name": "Seojun",
+          "gender": "male",
+          "accent": "Korean",
+          "style": "emotional, suspenseful",
+          "description": "pha cảm xúc, suspense",
+          "sample_text": "안녕하세요! 서준입니다. 감정적이고 긴장감 있는 목소리예요.",
+          "tags": ["emotional", "suspenseful", "korean", "male"],
+          "recommended_for": ["dramatic", "suspenseful", "emotional"]
+        },
+        {
+          "id": "ko_hyejin_female_5",
+          "name": "Hyejin",
+          "gender": "female",
+          "accent": "Korean",
+          "style": "advertisement, animated",
+          "description": "quảng cáo, hoạt hình",
+          "sample_text": "안녕하세요! 혜진입니다. 광고와 애니메이션에 적합한 목소리예요.",
+          "tags": ["advertisement", "animated", "korean", "female"],
+          "recommended_for": ["advertisement", "animation", "commercial"]
+        },
+        {
+          "id": "ko_won_male_5",
+          "name": "Won",
+          "gender": "male",
+          "style": "robotic, mechanical",
+          "description": "robot / robotic voice",
+          "sample_text": "안녕하세요! 원입니다. 로봇처럼 기계적인 목소리예요.",
+          "tags": ["robotic", "mechanical", "male", "tech"],
+          "recommended_for": ["technology", "robotic", "mechanical"]
+        }
+      ]
+    },
+    "fr": {
+      "language": "French",
+      "voices": [
+        {
+          "id": "fr_pierre_male_1",
+          "name": "Pierre",
+          "gender": "male",
+          "accent": "Parisian",
+          "style": "elegant, sophisticated",
+          "description": "Parisian – sang trọng",
+          "sample_text": "Bonjour ! Je suis Pierre, accent parisien élégant et sophistiqué.",
+          "tags": ["elegant", "sophisticated", "parisian", "male"],
+          "recommended_for": ["elegant", "sophisticated", "formal"]
+        },
+        {
+          "id": "fr_amelie_female_1",
+          "name": "Amélie",
+          "gender": "female",
+          "accent": "French",
+          "style": "gentle, romantic",
+          "description": "nhẹ nhàng, lãng mạn",
+          "sample_text": "Bonjour ! Je suis Amélie, voix douce et romantique.",
+          "tags": ["gentle", "romantic", "french", "female"],
+          "recommended_for": ["romantic", "gentle", "tender"]
+        },
+        {
+          "id": "fr_luc_male_2",
+          "name": "Luc",
+          "gender": "male",
+          "accent": "French",
+          "style": "deep, warm",
+          "description": "trầm, ấm áp",
+          "sample_text": "Bonjour ! Je suis Luc, voix profonde et chaleureuse.",
+          "tags": ["deep", "warm", "french", "male"],
+          "recommended_for": ["warm", "deep", "mature"]
+        },
+        {
+          "id": "fr_camille_female_2",
+          "name": "Camille",
+          "gender": "female",
+          "accent": "French",
+          "style": "bright, pleasant",
+          "description": "trong sáng, dễ nghe",
+          "sample_text": "Bonjour ! Je suis Camille, voix claire et agréable.",
+          "tags": ["bright", "pleasant", "french", "female"],
+          "recommended_for": ["bright", "pleasant", "cheerful"]
+        },
+        {
+          "id": "fr_chantal_female_3",
+          "name": "Chantal",
+          "gender": "female",
+          "accent": "French",
+          "style": "classic, narration",
+          "description": "cổ điển, thuyết minh",
+          "sample_text": "Bonjour ! Je suis Chantal, voix classique pour la narration.",
+          "tags": ["classic", "narration", "french", "female"],
+          "recommended_for": ["classic", "narration", "formal"]
+        },
+        {
+          "id": "fr_francois_male_3",
+          "name": "François",
+          "gender": "male",
+          "accent": "French",
+          "style": "strong, clear",
+          "description": "mạnh mẽ, rõ ràng",
+          "sample_text": "Bonjour ! Je suis François, voix forte et claire.",
+          "tags": ["strong", "clear", "french", "male"],
+          "recommended_for": ["strong", "clear", "authoritative"]
+        },
+        {
+          "id": "fr_sophie_female_4",
+          "name": "Sophie",
+          "gender": "female",
+          "accent": "French",
+          "style": "feminine, gentle",
+          "description": "nữ tính, dịu dàng",
+          "sample_text": "Bonjour ! Je suis Sophie, voix féminine et douce.",
+          "tags": ["feminine", "gentle", "french", "female"],
+          "recommended_for": ["feminine", "gentle", "soft"]
+        },
+        {
+          "id": "fr_etienne_male_4",
+          "name": "Étienne",
+          "gender": "male",
+          "accent": "French",
+          "style": "professional, emotional",
+          "description": "chuyên nghiệp, truyền cảm",
+          "sample_text": "Bonjour ! Je suis Étienne, voix professionnelle et émouvante.",
+          "tags": ["professional", "emotional", "french", "male"],
+          "recommended_for": ["professional", "emotional", "business"]
+        },
+        {
+          "id": "fr_juliette_female_5",
+          "name": "Juliette",
+          "gender": "female",
+          "accent": "French",
+          "style": "animated, gentle",
+          "description": "hoạt hình, nhẹ nhàng",
+          "sample_text": "Bonjour ! Je suis Juliette, voix animée et douce.",
+          "tags": ["animated", "gentle", "french", "female"],
+          "recommended_for": ["animated", "gentle", "cartoon"]
+        },
+        {
+          "id": "fr_marcel_male_5",
+          "name": "Marcel",
+          "gender": "male",
+          "accent": "French",
+          "age_group": "elder",
+          "style": "mature, deep",
+          "description": "già, trầm ấm",
+          "sample_text": "Bonjour ! Je suis Marcel, voix mature et profonde.",
+          "tags": ["mature", "deep", "elder", "male"],
+          "recommended_for": ["mature", "wise", "experienced"]
+        }
+      ]
+    },
+    "es": {
+      "language": "Spanish",
+      "voices": [
+        {
+          "id": "es_carlos_male_1",
+          "name": "Carlos",
+          "gender": "male",
+          "accent": "Latino",
+          "style": "energetic, dynamic",
+          "description": "Latino – năng động",
+          "sample_text": "¡Hola! Soy Carlos, acento latino energético y dinámico.",
+          "tags": ["energetic", "dynamic", "latino", "male"],
+          "recommended_for": ["energetic", "dynamic", "passionate"]
+        },
+        {
+          "id": "es_maria_female_1",
+          "name": "Maria",
+          "gender": "female",
+          "accent": "Spanish",
+          "style": "emotional, warm",
+          "description": "Tây Ban Nha – truyền cảm",
+          "sample_text": "¡Hola! Soy María, voz española emocional y cálida.",
+          "tags": ["emotional", "warm", "spanish", "female"],
+          "recommended_for": ["emotional", "warm", "passionate"]
+        },
+        {
+          "id": "es_sofia_es_female_2",
+          "name": "Sofia ES",
+          "gender": "female",
+          "accent": "Spain",
+          "style": "gentle, soft",
+          "description": "Spain accent – nhẹ nhàng",
+          "sample_text": "¡Hola! Soy Sofía, acento español suave y delicado.",
+          "tags": ["gentle", "soft", "spain", "female"],
+          "recommended_for": ["gentle", "soft", "delicate"]
+        },
+        {
+          "id": "es_juan_male_2",
+          "name": "Juan",
+          "gender": "male",
+          "accent": "Latino",
+          "style": "clear, strong",
+          "description": "Latino – rõ, mạnh mẽ",
+          "sample_text": "¡Hola! Soy Juan, voz latina clara y fuerte.",
+          "tags": ["clear", "strong", "latino", "male"],
+          "recommended_for": ["clear", "strong", "authoritative"]
+        },
+        {
+          "id": "es_lucia_female_3",
+          "name": "Lucia",
+          "gender": "female",
+          "accent": "Spanish",
+          "style": "melodious, soft",
+          "description": "thánh thót, mềm mại",
+          "sample_text": "¡Hola! Soy Lucía, voz melodiosa y suave.",
+          "tags": ["melodious", "soft", "spanish", "female"],
+          "recommended_for": ["melodious", "soft", "musical"]
+        },
+        {
+          "id": "es_diego_male_3",
+          "name": "Diego",
+          "gender": "male",
+          "accent": "Spanish",
+          "style": "deep, trustworthy",
+          "description": "trầm, tin cậy",
+          "sample_text": "¡Hola! Soy Diego, voz profunda y confiable.",
+          "tags": ["deep", "trustworthy", "spanish", "male"],
+          "recommended_for": ["trustworthy", "deep", "reliable"]
+        },
+        {
+          "id": "es_elena_female_4",
+          "name": "Elena",
+          "gender": "female",
+          "accent": "Spanish",
+          "style": "romantic, gentle",
+          "description": "lãng mạn, dịu dàng",
+          "sample_text": "¡Hola! Soy Elena, voz romántica y dulce.",
+          "tags": ["romantic", "gentle", "spanish", "female"],
+          "recommended_for": ["romantic", "gentle", "tender"]
+        },
+        {
+          "id": "es_mateo_male_4",
+          "name": "Mateo",
+          "gender": "male",
+          "accent": "Spanish",
+          "style": "youthful, energetic",
+          "description": "trẻ trung, năng lượng",
+          "sample_text": "¡Hola! Soy Mateo, voz joven y energética.",
+          "tags": ["youthful", "energetic", "spanish", "male"],
+          "recommended_for": ["youthful", "energetic", "dynamic"]
+        },
+        {
+          "id": "es_isabella_female_5",
+          "name": "Isabella",
+          "gender": "female",
+          "accent": "Spanish",
+          "style": "animated, bright",
+          "description": "hoạt hình, trong sáng",
+          "sample_text": "¡Hola! Soy Isabella, voz animada y brillante.",
+          "tags": ["animated", "bright", "spanish", "female"],
+          "recommended_for": ["animated", "bright", "cheerful"]
+        },
+        {
+          "id": "es_rafael_male_5",
+          "name": "Rafael",
+          "gender": "male",
+          "accent": "Spanish",
+          "style": "elegant, strong",
+          "description": "sang trọng, mạnh mẽ",
+          "sample_text": "¡Hola! Soy Rafael, voz elegante y fuerte.",
+          "tags": ["elegant", "strong", "spanish", "male"],
+          "recommended_for": ["elegant", "strong", "sophisticated"]
+        }
+      ]
+    },
+    "de": {
+      "language": "German",
+      "voices": [
+        {
+          "id": "de_hans_male_1",
+          "name": "Hans",
+          "gender": "male",
+          "accent": "Standard German",
+          "style": "clear, precise",
+          "description": "Standard German – rõ ràng",
+          "sample_text": "Guten Tag! Ich bin Hans, Standarddeutsch klar und präzise.",
+          "tags": ["clear", "precise", "standard", "male"],
+          "recommended_for": ["formal", "clear", "professional"]
+        },
+        {
+          "id": "de_greta_female_1",
+          "name": "Greta",
+          "gender": "female",
+          "accent": "German",
+          "style": "gentle, emotional",
+          "description": "nhẹ nhàng, truyền cảm",
+          "sample_text": "Guten Tag! Ich bin Greta, sanfte und emotionale Stimme.",
+          "tags": ["gentle", "emotional", "german", "female"],
+          "recommended_for": ["gentle", "emotional", "warm"]
+        },
+        {
+          "id": "de_klaus_male_2",
+          "name": "Klaus",
+          "gender": "male",
+          "accent": "German",
+          "style": "deep, mysterious",
+          "description": "trầm, bí ẩn",
+          "sample_text": "Guten Tag! Ich bin Klaus, tiefe und geheimnisvolle Stimme.",
+          "tags": ["deep", "mysterious", "german", "male"],
+          "recommended_for": ["mysterious", "deep", "dramatic"]
+        },
+        {
+          "id": "de_anneliese_female_2",
+          "name": "Anneliese",
+          "gender": "female",
+          "accent": "German",
+          "style": "classic, elegant",
+          "description": "cổ điển, thanh lịch",
+          "sample_text": "Guten Tag! Ich bin Anneliese, klassische und elegante Stimme.",
+          "tags": ["classic", "elegant", "german", "female"],
+          "recommended_for": ["classic", "elegant", "formal"]
+        },
+        {
+          "id": "de_lukas_male_3",
+          "name": "Lukas",
+          "gender": "male",
+          "accent": "Central European",
+          "style": "neutral, balanced",
+          "description": "nam Trung Âu – trung tính",
+          "sample_text": "Guten Tag! Ich bin Lukas, neutrale und ausgewogene Stimme.",
+          "tags": ["neutral", "balanced", "central_european", "male"],
+          "recommended_for": ["neutral", "balanced", "general"]
+        },
+        {
+          "id": "de_birgit_female_3",
+          "name": "Birgit",
+          "gender": "female",
+          "accent": "German",
+          "style": "strong, clear",
+          "description": "mạnh mẽ, rõ chữ",
+          "sample_text": "Guten Tag! Ich bin Birgit, starke und klare Stimme.",
+          "tags": ["strong", "clear", "german", "female"],
+          "recommended_for": ["strong", "clear", "authoritative"]
+        },
+        {
+          "id": "de_karl_male_4",
+          "name": "Karl",
+          "gender": "male",
+          "accent": "German",
+          "style": "serious, professional",
+          "description": "nghiêm túc, chuyên nghiệp",
+          "sample_text": "Guten Tag! Ich bin Karl, ernste und professionelle Stimme.",
+          "tags": ["serious", "professional", "german", "male"],
+          "recommended_for": ["serious", "professional", "business"]
+        },
+        {
+          "id": "de_heidi_female_4",
+          "name": "Heidi",
+          "gender": "female",
+          "age_group": "child",
+          "style": "childlike, bright",
+          "description": "trẻ em, trong sáng",
+          "sample_text": "Hallo! Ich bin Heidi, kindliche und helle Stimme.",
+          "tags": ["childlike", "bright", "child", "female"],
+          "recommended_for": ["children", "bright", "innocent"]
+        },
+        {
+          "id": "de_stefan_male_5",
+          "name": "Stefan",
+          "gender": "male",
+          "accent": "German",
+          "style": "deep, warm",
+          "description": "sâu, ấm",
+          "sample_text": "Guten Tag! Ich bin Stefan, tiefe und warme Stimme.",
+          "tags": ["deep", "warm", "german", "male"],
+          "recommended_for": ["warm", "deep", "mature"]
+        },
+        {
+          "id": "de_ingrid_female_5",
+          "name": "Ingrid",
+          "gender": "female",
+          "accent": "German",
+          "style": "gentle, deep",
+          "description": "dịu dàng, hơi trầm",
+          "sample_text": "Guten Tag! Ich bin Ingrid, sanfte und etwas tiefe Stimme.",
+          "tags": ["gentle", "deep", "german", "female"],
+          "recommended_for": ["gentle", "deep", "mature"]
+        }
+      ]
+    },
+    "ru": {
+      "language": "Russian",
+      "voices": [
+        {
+          "id": "ru_dmitry_male_1",
+          "name": "Dmitry",
+          "gender": "male",
+          "accent": "Moscow",
+          "style": "deep, strong",
+          "description": "Moscow – trầm, mạnh mẽ",
+          "sample_text": "Привет! Я Дмитрий, московский глубокий и сильный голос.",
+          "tags": ["deep", "strong", "moscow", "male"],
+          "recommended_for": ["strong", "authoritative", "deep"]
+        },
+        {
+          "id": "ru_olga_female_1",
+          "name": "Olga",
+          "gender": "female",
+          "accent": "Russian",
+          "style": "gentle, emotional",
+          "description": "dịu dàng, truyền cảm",
+          "sample_text": "Привет! Я Ольга, нежный и эмоциональный голос.",
+          "tags": ["gentle", "emotional", "russian", "female"],
+          "recommended_for": ["gentle", "emotional", "warm"]
+        },
+        {
+          "id": "ru_svetlana_female_2",
+          "name": "Svetlana",
+          "gender": "female",
+          "accent": "Russian",
+          "style": "feminine, elegant",
+          "description": "nữ tính, hơi sang",
+          "sample_text": "Привет! Я Светлана, женственный и элегантный голос.",
+          "tags": ["feminine", "elegant", "russian", "female"],
+          "recommended_for": ["feminine", "elegant", "sophisticated"]
+        },
+        {
+          "id": "ru_ivan_male_2",
+          "name": "Ivan",
+          "gender": "male",
+          "accent": "Russian",
+          "style": "masculine, clear",
+          "description": "nam tính, rõ chữ",
+          "sample_text": "Привет! Я Иван, мужественный и четкий голос.",
+          "tags": ["masculine", "clear", "russian", "male"],
+          "recommended_for": ["masculine", "clear", "strong"]
+        },
+        {
+          "id": "ru_anastasia_female_3",
+          "name": "Anastasia",
+          "gender": "female",
+          "accent": "Russian",
+          "style": "mixed, serious",
+          "description": "lẫn lộn giữa nhẹ & nghiêm túc",
+          "sample_text": "Привет! Я Анастасия, смешанный серьезный голос.",
+          "tags": ["mixed", "serious", "russian", "female"],
+          "recommended_for": ["serious", "mixed", "versatile"]
+        },
+        {
+          "id": "ru_fyodor_male_3",
+          "name": "Fyodor",
+          "gender": "male",
+          "accent": "Russian",
+          "age_group": "elder",
+          "style": "mature, strong",
+          "description": "già, mạnh mẽ",
+          "sample_text": "Привет! Я Федор, зрелый и сильный голос.",
+          "tags": ["mature", "strong", "elder", "male"],
+          "recommended_for": ["mature", "wise", "experienced"]
+        },
+        {
+          "id": "ru_natalia_female_4",
+          "name": "Natalia",
+          "gender": "female",
+          "accent": "Russian",
+          "style": "animated, character",
+          "description": "nữ – hoạt hình / nhân vật",
+          "sample_text": "Привет! Я Наталья, анимированный персонажный голос.",
+          "tags": ["animated", "character", "russian", "female"],
+          "recommended_for": ["animation", "character", "dramatic"]
+        },
+        {
+          "id": "ru_alexei_male_4",
+          "name": "Alexei",
+          "gender": "male",
+          "accent": "Russian",
+          "style": "youthful, fast",
+          "description": "trẻ trung, nhanh",
+          "sample_text": "Привет! Я Алексей, молодой и быстрый голос.",
+          "tags": ["youthful", "fast", "russian", "male"],
+          "recommended_for": ["youthful", "energetic", "dynamic"]
+        },
+        {
+          "id": "ru_katya_female_5",
+          "name": "Katya",
+          "gender": "female",
+          "age_group": "child",
+          "style": "childlike, cute",
+          "description": "nữ trẻ em, dễ thương",
+          "sample_text": "Привет! Я Катя, детский милый голос.",
+          "tags": ["childlike", "cute", "child", "female"],
+          "recommended_for": ["children", "cute", "innocent"]
+        },
+        {
+          "id": "ru_sergei_male_5",
+          "name": "Sergei",
+          "gender": "male",
+          "accent": "Russian",
+          "style": "deep, rich",
+          "description": "sâu, đậm âm trầm",
+          "sample_text": "Привет! Я Сергей, глубокий и богатый бас.",
+          "tags": ["deep", "rich", "russian", "male"],
+          "recommended_for": ["deep", "rich", "bass"]
+        }
+      ]
+    },
+    "it": {
+      "language": "Italian",
+      "voices": [
+        {
+          "id": "it_alessandro_male_1",
+          "name": "Alessandro",
+          "gender": "male",
+          "accent": "Italian",
+          "style": "emotional, masculine",
+          "description": "truyền cảm, nam tính",
+          "sample_text": "Ciao! Sono Alessandro, voce emotiva e maschile.",
+          "tags": ["emotional", "masculine", "italian", "male"],
+          "recommended_for": ["emotional", "masculine", "passionate"]
+        },
+        {
+          "id": "it_isabella_it_female_1",
+          "name": "Isabella IT",
+          "gender": "female",
+          "accent": "Italian",
+          "style": "cute, gentle",
+          "description": "dễ thương, nhẹ nhàng",
+          "sample_text": "Ciao! Sono Isabella, voce dolce e gentile.",
+          "tags": ["cute", "gentle", "italian", "female"],
+          "recommended_for": ["cute", "gentle", "sweet"]
+        },
+        {
+          "id": "it_sofia_it_female_2",
+          "name": "Sofia IT",
+          "gender": "female",
+          "accent": "Italian",
+          "style": "romantic, feminine",
+          "description": "lãng mạn, nữ tính",
+          "sample_text": "Ciao! Sono Sofia, voce romantica e femminile.",
+          "tags": ["romantic", "feminine", "italian", "female"],
+          "recommended_for": ["romantic", "feminine", "tender"]
+        },
+        {
+          "id": "it_luca_it_male_2",
+          "name": "Luca IT",
+          "gender": "male",
+          "accent": "Italian",
+          "style": "energetic, clear",
+          "description": "năng động, rõ chữ",
+          "sample_text": "Ciao! Sono Luca, voce energica e chiara.",
+          "tags": ["energetic", "clear", "italian", "male"],
+          "recommended_for": ["energetic", "clear", "dynamic"]
+        },
+        {
+          "id": "it_chiara_female_3",
+          "name": "Chiara",
+          "gender": "female",
+          "accent": "Italian",
+          "style": "professional, clear",
+          "description": "chuyên nghiệp, rõ lời",
+          "sample_text": "Ciao! Sono Chiara, voce professionale e chiara.",
+          "tags": ["professional", "clear", "italian", "female"],
+          "recommended_for": ["professional", "clear", "business"]
+        },
+        {
+          "id": "it_giuseppe_male_3",
+          "name": "Giuseppe",
+          "gender": "male",
+          "accent": "Italian",
+          "style": "deep, classic",
+          "description": "trầm, cổ điển",
+          "sample_text": "Ciao! Sono Giuseppe, voce profonda e classica.",
+          "tags": ["deep", "classic", "italian", "male"],
+          "recommended_for": ["classic", "deep", "traditional"]
+        },
+        {
+          "id": "it_giulia_female_4",
+          "name": "Giulia",
+          "gender": "female",
+          "age_group": "child",
+          "style": "animated, childlike",
+          "description": "hoạt hình, trẻ em",
+          "sample_text": "Ciao! Sono Giulia, voce animata e infantile.",
+          "tags": ["animated", "childlike", "child", "female"],
+          "recommended_for": ["animation", "children", "cheerful"]
+        },
+        {
+          "id": "it_marco_male_4",
+          "name": "Marco",
+          "gender": "male",
+          "accent": "Italian",
+          "style": "strong, emotional",
+          "description": "mạnh mẽ, truyền cảm",
+          "sample_text": "Ciao! Sono Marco, voce forte ed emotiva.",
+          "tags": ["strong", "emotional", "italian", "male"],
+          "recommended_for": ["strong", "emotional", "passionate"]
+        },
+        {
+          "id": "it_laura_it_female_5",
+          "name": "Laura IT",
+          "gender": "female",
+          "accent": "Italian",
+          "style": "soft, gentle",
+          "description": "mềm mại, dịu dàng",
+          "sample_text": "Ciao! Sono Laura, voce morbida e dolce.",
+          "tags": ["soft", "gentle", "italian", "female"],
+          "recommended_for": ["soft", "gentle", "tender"]
+        },
+        {
+          "id": "it_matteo_it_male_5",
+          "name": "Matteo IT",
+          "gender": "male",
+          "accent": "Italian",
+          "style": "neutral, articulate",
+          "description": "trung tính, phát âm tốt",
+          "sample_text": "Ciao! Sono Matteo, voce neutrale e articolata.",
+          "tags": ["neutral", "articulate", "italian", "male"],
+          "recommended_for": ["neutral", "clear", "professional"]
+        }
+      ]
+    },
+    "special": {
+      "language": "Special Effects",
+      "voices": [
+        {
+          "id": "special_robotx_neutral_1",
+          "name": "RobotX",
+          "gender": "neutral",
+          "style": "metallic, robotic",
+          "description": "metallic, âm robot",
+          "sample_text": "Hello! I am RobotX, metallic robotic voice.",
+          "tags": ["metallic", "robotic", "tech", "neutral"],
+          "recommended_for": ["technology", "futuristic", "robotic"]
+        },
+        {
+          "id": "special_anime_girl_female_1",
+          "name": "AnimeGirl",
+          "gender": "female",
+          "style": "very high, cute",
+          "description": "rất cao, đáng yêu",
+          "sample_text": "Kyaa~! I'm AnimeGirl, super high and cute voice!",
+          "tags": ["very_high", "cute", "anime", "female"],
+          "recommended_for": ["anime", "cute", "high_pitch"]
+        },
+        {
+          "id": "special_anime_boy_male_1",
+          "name": "AnimeBoy",
+          "gender": "male",
+          "style": "fast, animated",
+          "description": "nhanh, hoạt hình",
+          "sample_text": "Yo! I'm AnimeBoy, fast and animated voice!",
+          "tags": ["fast", "animated", "anime", "male"],
+          "recommended_for": ["anime", "fast", "energetic"]
+        },
+        {
+          "id": "special_child_soft_female_2",
+          "name": "ChildSoft",
+          "gender": "female",
+          "age_group": "child",
+          "style": "small, soft",
+          "description": "trẻ em, giọng nhỏ, mềm",
+          "sample_text": "Hi... I'm ChildSoft, small and soft voice...",
+          "tags": ["small", "soft", "child", "female"],
+          "recommended_for": ["children", "soft", "innocent"]
+        },
+        {
+          "id": "special_child_strong_male_2",
+          "name": "ChildStrong",
+          "gender": "male",
+          "age_group": "child",
+          "style": "strong, clear",
+          "description": "trẻ em, mạnh, rõ chữ",
+          "sample_text": "Hey! I'm ChildStrong, strong and clear voice!",
+          "tags": ["strong", "clear", "child", "male"],
+          "recommended_for": ["children", "strong", "clear"]
+        },
+        {
+          "id": "special_elder_male_3",
+          "name": "Elder",
+          "gender": "male",
+          "age_group": "elder",
+          "style": "mature, shaky",
+          "description": "người già, trầm, hơi rung",
+          "sample_text": "Hello... I'm Elder, mature and slightly shaky voice...",
+          "tags": ["mature", "shaky", "elder", "male"],
+          "recommended_for": ["mature", "wise", "experienced"]
+        },
+        {
+          "id": "special_whisper_female_3",
+          "name": "Whisper",
+          "gender": "female",
+          "style": "whispered, low volume",
+          "description": "thì thầm, âm lượng nhỏ",
+          "sample_text": "*whispers* I'm Whisper, very quiet voice...",
+          "tags": ["whispered", "low_volume", "secretive", "female"],
+          "recommended_for": ["secretive", "intimate", "mysterious"]
+        },
+        {
+          "id": "special_deep_bass_male_4",
+          "name": "DeepBass",
+          "gender": "male",
+          "style": "very deep bass",
+          "description": "bass rất sâu",
+          "sample_text": "Hello... I'm DeepBass... very deep voice...",
+          "tags": ["very_deep", "bass", "male", "low"],
+          "recommended_for": ["bass", "deep", "authoritative"]
+        },
+        {
+          "id": "special_high_pitch_female_4",
+          "name": "HighPitch",
+          "gender": "female",
+          "style": "very high pitch",
+          "description": "cao độ rất cao",
+          "sample_text": "Hi! I'm HighPitch! Very high voice!",
+          "tags": ["very_high", "high_pitch", "female", "sharp"],
+          "recommended_for": ["high_pitch", "sharp", "attention"]
+        },
+        {
+          "id": "special_monster_neutral_5",
+          "name": "Monster",
+          "gender": "neutral",
+          "style": "scary, echoing",
+          "description": "âm ghê rợn, hơi vang",
+          "sample_text": "Grrr... I'm Monster... scary echoing voice...",
+          "tags": ["scary", "echoing", "monster", "neutral"],
+          "recommended_for": ["horror", "scary", "dramatic"]
+        },
+        {
+          "id": "special_announcer_male_5",
+          "name": "Announcer",
+          "gender": "male",
+          "style": "stage, powerful",
+          "description": "phong cách sân khấu, mạnh mẽ",
+          "sample_text": "LADIES AND GENTLEMEN! I'm Announcer, stage voice!",
+          "tags": ["stage", "powerful", "male", "theatrical"],
+          "recommended_for": ["announcement", "stage", "powerful"]
+        },
+        {
+          "id": "special_narrator_female_6",
+          "name": "Narrator",
+          "gender": "female",
+          "style": "audiobook, slow, clear",
+          "description": "sách nói, chậm, rõ chữ",
+          "sample_text": "Welcome... I'm Narrator... slow and clear voice...",
+          "tags": ["audiobook", "slow", "clear", "female"],
+          "recommended_for": ["audiobook", "narration", "education"]
+        },
+        {
+          "id": "special_storyteller_male_6",
+          "name": "Storyteller",
+          "gender": "male",
+          "style": "gentle, storytelling",
+          "description": "nhẹ nhàng, kể chuyện",
+          "sample_text": "Once upon a time... I'm Storyteller...",
+          "tags": ["gentle", "storytelling", "male", "warm"],
+          "recommended_for": ["storytelling", "gentle", "warm"]
+        },
+        {
+          "id": "special_coach_male_7",
+          "name": "Coach",
+          "gender": "male",
+          "style": "motivational, strong",
+          "description": "động lực, mạnh mẽ",
+          "sample_text": "Come on! I'm Coach, motivational voice!",
+          "tags": ["motivational", "strong", "male", "energetic"],
+          "recommended_for": ["motivation", "energy", "training"]
+        },
+        {
+          "id": "special_news_anchor_female_7",
+          "name": "NewsAnchor",
+          "gender": "female",
+          "style": "serious, clear",
+          "description": "nghiêm túc, rõ ràng",
+          "sample_text": "Good evening. I'm NewsAnchor, serious and clear.",
+          "tags": ["serious", "clear", "female", "professional"],
+          "recommended_for": ["news", "serious", "professional"]
+        },
+        {
+          "id": "special_villain_male_8",
+          "name": "Villain",
+          "gender": "male",
+          "style": "deep, threatening",
+          "description": "sâu, đe doạ",
+          "sample_text": "Mwahaha... I'm Villain... deep and threatening...",
+          "tags": ["deep", "threatening", "male", "evil"],
+          "recommended_for": ["dramatic", "threatening", "evil"]
+        },
+        {
+          "id": "special_fairy_female_8",
+          "name": "Fairy",
+          "gender": "female",
+          "style": "light, magical",
+          "description": "nhẹ như cổ tích",
+          "sample_text": "*magical chimes* I'm Fairy, light magical voice!",
+          "tags": ["light", "magical", "female", "fantasy"],
+          "recommended_for": ["fantasy", "magical", "light"]
+        }
+      ]
+    }
+  },
+  "categories": {
+    "by_gender": {
+      "male": 53,
+      "female": 50,
+      "neutral": 4
+    },
+    "by_age": {
+      "child": 8,
+      "adult": 91,
+      "elder": 8
+    },
+    "by_style": {
+      "professional": 15,
+      "emotional": 12,
+      "anime": 8,
+      "robotic": 4,
+      "child": 8,
+      "classic": 6,
+      "romantic": 8,
+      "energetic": 10,
+      "gentle": 12,
+      "strong": 10,
+      "special": 16
+    },
+    "by_language": {
+      "vi": 10,
+      "en": 10,
+      "ja": 10,
+      "zh": 10,
+      "ko": 10,
+      "fr": 10,
+      "es": 10,
+      "de": 10,
+      "ru": 10,
+      "it": 10,
+      "special": 17
+    }
+  },
+  "usage_stats": {
+    "total_requests": 0,
+    "most_popular": [],
+    "last_updated": "2024-01-20T00:00:00Z"
+  }
+}
